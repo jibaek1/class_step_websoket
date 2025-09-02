@@ -1,4 +1,4 @@
-package com.example.class_step_websoket;
+package com.example.class_step_websocket;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

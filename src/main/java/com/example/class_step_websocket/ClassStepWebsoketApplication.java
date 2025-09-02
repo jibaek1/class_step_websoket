@@ -1,4 +1,4 @@
-package com.example.class_step_websoket;
+package com.example.class_step_websocket;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
