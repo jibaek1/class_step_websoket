@@ -12,7 +12,8 @@ import lombok.NoArgsConstructor;
 @Entity
 public class Chat {
 
-    @Id@GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
     private String msg;
 
